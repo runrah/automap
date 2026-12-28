@@ -1,7 +1,7 @@
 # AutOmap
 
 Generates a draft orienteering map (`.ocd`, ISOM 2017-2 symbols) from LiDAR and
-vector data, e.g. a download from mapmagic.dk.
+vector data.
 
 It is a program for the computer, with a window for Windows and a command line. The same code also makes maps
 inside a web page: see [In a web page](#in-a-web-page). [RouteLab](https://routelab-orienteering.org) uses it that way.
