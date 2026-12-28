@@ -1,0 +1,10 @@
+{
+  "name": "automap-browser",
+  "private": true,
+  "license": "AGPL-3.0-or-later",
+  "description": "The libraries that AutOmap uses in a web page",
+  "dependencies": {
+    "laz-perf": "0.0.7",
+    "onnxruntime-web": "1.31.1"
+  }
+}

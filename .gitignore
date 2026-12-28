@@ -1,0 +1,31 @@
+__pycache__/
+node_modules/
+.env*
+
+# Maps, laser data, aerial photos and training data never go in this repository.
+*.[oO][cC][dD]
+*.[oO][mM][aA][pP]
+*.[xX][mM][aA][pP]
+*.[wW][cC][dD]
+*.[lL][aA][zZ]
+*.[lL][aA][sS]
+*.[tT][iI][fF]
+*.[tT][iI][fF][fF]
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[pP][nN][gG]
+*.[dD][xX][fF]
+*.[gG][pP][kK][gG]
+*.[zZ][iI][pP]
+*.[pP][dD][fF]
+*.npz
+osm_*.json
+# Training reports name the maps and the folders on the computer. README.md gives the totals instead.
+*_report.txt
+# The trained trees are kept as trees.json and trees.bin, which every version of the libraries can read.
+*.joblib
+
+# not maps: the empty symbol sets and the icon
+!automap/data/isom2017-2_1?000.ocd
+!automap/data/logo.png
+unet32.onnx
